@@ -102,7 +102,14 @@ The skills remind users to cite the tools they use:
 - DeepLC: Bouwmeester et al., *Nature Methods* (2021), doi:10.1038/s41592-021-01301-5
 - IM2Deep: Devreese et al., *Analytical Chemistry* (2025), doi:10.1021/acs.analchem.5c01142
 - MS²PIP: Declercq et al., *Nucleic Acids Research* (2023), doi:10.1093/nar/gkad335
+- MS²Rescore: Buur, Declercq et al., *Journal of Proteome Research* (2024), doi:10.1021/acs.jproteome.3c00785;
+  for timsTOF data also Declercq, Devreese et al., *Journal of Proteome Research* (2025), doi:10.1021/acs.jproteome.4c00609
 - OmicsFM: Heyndrickx et al., *bioRxiv* (2026), doi:10.64898/2026.08.25.747021
+- MuMDIA: no publication yet; cite https://github.com/CompOmics/MuMDIA with the release used
+- Peptonizer2000: "The Peptonizer2000: bringing confidence to metaproteomics", *bioRxiv* (2024), doi:10.1101/2024.05.20.594958
+- psm_utils: Gabriels et al., *Journal of Proteome Research* (2022), doi:10.1021/acs.jproteome.2c00609
+- MLMarker: no publication yet; cite https://github.com/TineClaeys/MLMarker with the version used
+- MoDPA: Zenodo record, doi:10.5281/zenodo.18310674
 - lesSDRF: Claeys et al., *Nature Communications* (2023), doi:10.1038/s41467-023-42543-5
 - Scop3P: Ramasamy et al., *Journal of Proteome Research* (2020), doi:10.1021/acs.jproteome.0c00306
 - ThermoRawFileParser: Hulstaert et al., *Journal of Proteome Research* (2020), doi:10.1021/acs.jproteome.9b00328
