@@ -9,6 +9,7 @@
     "url": "https://www.compomics.com"
   },
   "repository": "https://github.com/compomics/CompOmics-Plugin",
+  "license": "Apache-2.0",
   "homepage": "https://www.compomics.com",
   "keywords": ["proteomics", "mass-spectrometry", "retention-time", "ion-mobility", "spectral-library", "rescoring", "deeplc", "im2deep", "ms2pip", "ms2rescore", "omicsfm", "foundation-model", "mumdia", "dia", "peptonizer2000", "metaproteomics", "psm-utils", "mlmarker", "tissue-prediction", "modpa", "ptm", "lessdrf", "sdrf", "metadata", "scop3p", "phosphorylation", "thermorawfileparser", "raw", "mzml", "compomics"]
 }
