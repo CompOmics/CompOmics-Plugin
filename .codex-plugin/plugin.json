@@ -1,0 +1,52 @@
+{
+  "name": "compomics",
+  "version": "0.1.0",
+  "description": "Skills for running the tools of the CompOmics group (VIB-UGent) with an AI agent. Currently: DeepLC (peptide retention time), IM2Deep (CCS and ion mobility), MS²PIP (fragmentation spectra), predicted spectral libraries that combine the three, MS²Rescore (rescoring of peptide identifications), OmicsFM (foundation model for proteomics and transcriptomics), MuMDIA (DIA search engine), the Peptonizer2000 (taxonomic analysis of metaproteomics samples), psm_utils (reading and converting PSM files), MLMarker (tissue prediction from proteomics samples), MoDPA (associations between post-translational modifications), lesSDRF (SDRF metadata files for proteomics data), Scop3P (human phosphorylation sites in context), and ThermoRawFileParser (conversion of Thermo RAW files).",
+  "author": {
+    "name": "CompOmics",
+    "url": "https://www.compomics.com"
+  },
+  "homepage": "https://www.compomics.com",
+  "repository": "https://github.com/CompOmics/CompOmics-Plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "compomics",
+    "proteomics",
+    "mass-spectrometry",
+    "metaproteomics",
+    "retention-time",
+    "ion-mobility",
+    "spectral-library",
+    "rescoring",
+    "dia",
+    "ptm",
+    "phosphorylation",
+    "sdrf",
+    "deeplc",
+    "im2deep",
+    "ms2pip",
+    "ms2rescore",
+    "omicsfm",
+    "mumdia",
+    "peptonizer2000",
+    "psm-utils",
+    "mlmarker",
+    "modpa",
+    "lessdrf",
+    "scop3p",
+    "thermorawfileparser"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CompOmics",
+    "shortDescription": "Run CompOmics proteomics tools",
+    "longDescription": "Skills that let your agent run the tools of the CompOmics group (VIB-UGent): how to install each tool, how to prepare the input, and how to run it. Predict peptide retention times (DeepLC), collisional cross sections and ion mobility (IM2Deep), and fragmentation spectra (MS²PIP), or combine the three into a predicted spectral library. Rescore search engine results (MS²Rescore), search DIA data (MuMDIA), find the taxa in a metaproteomics sample (Peptonizer2000), read and convert PSM files (psm_utils), predict the tissue of origin of a sample (MLMarker), find associations between post-translational modifications (MoDPA), create SDRF metadata files (lesSDRF), look up human phosphorylation sites (Scop3P), and convert Thermo RAW files (ThermoRawFileParser). The tools run locally where the agent can execute commands; some download models or query public web services on first use.",
+    "developerName": "CompOmics (VIB-UGent)",
+    "category": "Research",
+    "websiteURL": "https://www.compomics.com",
+    "supportURL": "https://github.com/CompOmics/CompOmics-Plugin/issues",
+    "brandColor": "#276BA6",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

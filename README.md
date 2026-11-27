@@ -1,11 +1,13 @@
-# CompOmics plugin for Claude
+# CompOmics plugin
 
-Skills that let Claude run the tools of the [CompOmics](https://www.compomics.com)
-group (VIB-UGent): how to install them, how to prepare the input, and how to run them.
+Agent skills that let AI agents such as Claude and OpenAI Codex run the tools of the
+[CompOmics](https://www.compomics.com) group (VIB-UGent): how to install them, how to prepare
+the input, and how to run them. The skills follow the open Agent Skills format (one `SKILL.md`
+per tool), so any agent that supports that format can use them.
 
 ## Skills
 
-| Skill | What Claude does with it |
+| Skill | What the agent does with it |
 |---|---|
 | `deeplc` | Predicts peptide retention times with [DeepLC](https://github.com/compomics/DeepLC), calibrated to your own LC setup. |
 | `im2deep` | Predicts peptide collisional cross sections and ion mobility with [IM2Deep](https://github.com/compomics/IM2Deep). |
@@ -26,6 +28,8 @@ More tools will follow.
 
 ## Install
 
+### Claude
+
 **Claude (web or desktop app).** Open *Customize > Plugins*, choose *Add > Add marketplace*,
 and enter the address of this repository (`compomics/CompOmics-Plugin`). Then add the *CompOmics*
 plugin from the list.
@@ -36,6 +40,22 @@ plugin from the list.
 /plugin marketplace add compomics/CompOmics-Plugin
 /plugin install compomics@compomics
 ```
+
+### OpenAI Codex
+
+Add this repository as a plugin marketplace:
+
+```
+codex plugin marketplace add CompOmics/CompOmics-Plugin
+```
+
+Then install the *CompOmics* plugin from the Plugins Directory in the Codex or ChatGPT
+desktop app.
+
+### Other agents
+
+Copy the folders under `skills/` into the skills directory of your agent. Each folder is a
+self-contained skill.
 
 ## Use
 
@@ -56,22 +76,27 @@ Ask in your own words, for example:
 - "Which phosphosites are known on human p53, and what is the evidence for S315?"
 - "Convert the RAW files in this folder to mzML."
 
-Claude loads the matching skill by itself. To call it explicitly, type `/compomics:deeplc`,
+The agent loads the matching skill by itself. In Claude Code you can also call a skill
+explicitly: type `/compomics:deeplc`,
 `/compomics:im2deep`, `/compomics:ms2pip`, `/compomics:spectral-library`,
 `/compomics:ms2rescore`, `/compomics:omicsfm`, `/compomics:dia-search`,
 `/compomics:peptonizer2000`, `/compomics:psm-utils`, `/compomics:mlmarker`, `/compomics:modpa`, `/compomics:lessdrf`, `/compomics:scop3p`, or `/compomics:thermorawfileparser`.
 
-The tools run where Claude can execute commands: Claude Code, or Claude with access to a
-folder on your computer. Claude installs a tool when it is not there yet; all three need
-Python 3.11 or newer. MS²PIP downloads its models on first use, so it needs internet access to
-`genesis.ugent.be` or `zenodo.org`.
+The tools run where the agent can execute commands, for example Claude Code, Codex, or Claude
+with access to a folder on your computer. The agent installs a tool when it is not there yet;
+the Python tools need Python 3.11 or newer. MS²PIP downloads its models on first use, so it
+needs internet access to `genesis.ugent.be` or `zenodo.org`.
 
 ## Repository layout
 
 ```
 .claude-plugin/
-    plugin.json           plugin manifest (name, version)
+    plugin.json           plugin manifest for Claude (name, version)
     marketplace.json      lets people install straight from this repository
+.codex-plugin/
+    plugin.json           plugin manifest for OpenAI Codex and ChatGPT
+assets/
+    logo.png              CompOmics logo, used as the plugin icon
 skills/
     deeplc/SKILL.md       one page of notes, plus links to the tool's own documentation
     im2deep/SKILL.md
@@ -92,8 +117,9 @@ skills/
 Each skill is one short file: what the tool is for, how to install and run it, the few
 things that go wrong silently, and links to the tool's README and documentation, which stay
 the authority. To add a tool, add a folder under `skills/` with its own
-`SKILL.md`, and raise `version` in
-`plugin.json` so that existing users receive the update.
+`SKILL.md`, and raise `version` in both
+`.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` so that existing users receive
+the update.
 
 ## Citing
 
