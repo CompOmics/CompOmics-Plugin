@@ -1,0 +1,13 @@
+{
+  "name": "compomics",
+  "displayName": "CompOmics",
+  "version": "0.1.0",
+  "description": "Skills for running CompOmics tools with Claude. Currently: DeepLC (peptide retention time), IM2Deep (CCS and ion mobility), MS²PIP (fragmentation spectra), predicted spectral libraries that combine the three, MS²Rescore (rescoring of peptide identifications), OmicsFM (foundation model for proteomics and transcriptomics), MuMDIA (DIA search engine), the Peptonizer2000 (taxonomic analysis of metaproteomics samples), psm_utils (reading and converting PSM files), MLMarker (tissue prediction from proteomics samples), MoDPA (associations between post-translational modifications), lesSDRF (SDRF metadata files for proteomics data), Scop3P (human phosphorylation sites in context), and ThermoRawFileParser (conversion of Thermo RAW files).",
+  "author": {
+    "name": "CompOmics",
+    "url": "https://www.compomics.com"
+  },
+  "repository": "https://github.com/compomics/CompOmics-Plugin",
+  "homepage": "https://www.compomics.com",
+  "keywords": ["proteomics", "mass-spectrometry", "retention-time", "ion-mobility", "spectral-library", "rescoring", "deeplc", "im2deep", "ms2pip", "ms2rescore", "omicsfm", "foundation-model", "mumdia", "dia", "peptonizer2000", "metaproteomics", "psm-utils", "mlmarker", "tissue-prediction", "modpa", "ptm", "lessdrf", "sdrf", "metadata", "scop3p", "phosphorylation", "thermorawfileparser", "raw", "mzml", "compomics"]
+}
